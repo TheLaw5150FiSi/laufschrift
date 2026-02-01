@@ -1,0 +1,67 @@
+package v1;
+
+public class headline_test {
+
+    static void main(String[] args) {
+        String headline =  "                                                                                 ";
+        String headline1 = "███████╗███████╗██╗         ██████╗ ██╗   ██╗███╗   ██╗███╗   ██╗███████╗██████╗ ";
+        String headline2 = "██╔════╝██╔════╝██║         ██╔══██╗██║   ██║████╗  ██║████╗  ██║██╔════╝██╔══██ ";
+        String headline3 = "█████╗  █████╗  ██║         ██████╔╝██║   ██║██╔██╗ ██║██╔██╗ ██║█████╗  ██████╔╝";
+        String headline4 = "██╔══╝  ██╔══╝  ██║         ██╔══██╗██║   ██║██║╚██╗██║██║╚██╗██║██╔══╝  ██╔══██╗";
+        String headline5 = "███████╗███████╗███████╗    ██║  ██║╚██████╔╝██║ ╚████║██║ ╚████║███████╗██║  ██║";
+        String headline6 = "╚══════╝╚══════╝╚══════╝    ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═ ";
+        String headline7 = " ";
+
+        int delay = 5;
+
+        for (int i = 0; i< headline.length(); i++) {
+            System.out.print(headline1.charAt(i));
+            try {
+                Thread.sleep(delay);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+        for (int i = 0; i< headline.length(); i++) {
+            System.out.print(headline2.charAt(i));
+            try {
+                Thread.sleep(delay);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+        for (int i = 0; i< headline.length(); i++) {
+            System.out.print(headline3.charAt(i));
+            try {
+                Thread.sleep(delay);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+        for (int i = 0; i< headline.length(); i++) {
+            System.out.print(headline4.charAt(i));
+            try {
+                Thread.sleep(delay);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+        for (int i = 0; i< headline.length(); i++) {
+            System.out.print(headline5.charAt(i));
+            try {
+                Thread.sleep(delay);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+        for (int i = 0; i< headline.length(); i++) {
+            System.out.print(headline6.charAt(i));
+            try {
+                Thread.sleep(delay);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+
+    }
+}
