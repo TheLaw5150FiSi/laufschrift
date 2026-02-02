@@ -1,67 +1,29 @@
 package v1;
 
-public class headline_test {
+public class HeadlineTest {
 
-    static void main(String[] args) {
-        String headline =  "                                                                                 ";
-        String headline1 = "███████╗███████╗██╗         ██████╗ ██╗   ██╗███╗   ██╗███╗   ██╗███████╗██████╗ ";
-        String headline2 = "██╔════╝██╔════╝██║         ██╔══██╗██║   ██║████╗  ██║████╗  ██║██╔════╝██╔══██ ";
-        String headline3 = "█████╗  █████╗  ██║         ██████╔╝██║   ██║██╔██╗ ██║██╔██╗ ██║█████╗  ██████╔╝";
-        String headline4 = "██╔══╝  ██╔══╝  ██║         ██╔══██╗██║   ██║██║╚██╗██║██║╚██╗██║██╔══╝  ██╔══██╗";
-        String headline5 = "███████╗███████╗███████╗    ██║  ██║╚██████╔╝██║ ╚████║██║ ╚████║███████╗██║  ██║";
-        String headline6 = "╚══════╝╚══════╝╚══════╝    ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═ ";
-        String headline7 = " ";
+    public static void main(String[] args) {
+        String[] lines = {
+            "███████╗███████╗██╗         ██████╗ ██╗   ██╗███╗   ██╗███╗   ██╗███████╗██████╗ ",
+            "██╔════╝██╔════╝██║         ██╔══██╗██║   ██║████╗  ██║████╗  ██║██╔════╝██╔══██ ",
+            "█████╗  █████╗  ██║         ██████╔╝██║   ██║██╔██╗ ██║██╔██╗ ██║█████╗  ██████╔╝",
+            "██╔══╝  ██╔══╝  ██║         ██╔══██╗██║   ██║██║╚██╗██║██║╚██╗██║██╔══╝  ██╔══██╗",
+            "███████╗███████╗███████╗    ██║  ██║╚██████╔╝██║ ╚████║██║ ╚████║███████╗██║  ██║",
+            "╚══════╝╚══════╝╚══════╝    ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═ "
+        };
 
-        int delay = 5;
+        int delay = 5; // ms
 
-        for (int i = 0; i< headline.length(); i++) {
-            System.out.print(headline1.charAt(i));
-            try {
-                Thread.sleep(delay);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
+        for (String line : lines) {
+            for (int i = 0; i < line.length(); i++) {
+                System.out.print(line.charAt(i));
+                try {
+                    Thread.sleep(delay);
+                } catch (InterruptedException e) {
+                    e.printStackTrace();
+                }
             }
+            System.out.println(); // nächste Zeile
         }
-        for (int i = 0; i< headline.length(); i++) {
-            System.out.print(headline2.charAt(i));
-            try {
-                Thread.sleep(delay);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
-            }
-        }
-        for (int i = 0; i< headline.length(); i++) {
-            System.out.print(headline3.charAt(i));
-            try {
-                Thread.sleep(delay);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
-            }
-        }
-        for (int i = 0; i< headline.length(); i++) {
-            System.out.print(headline4.charAt(i));
-            try {
-                Thread.sleep(delay);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
-            }
-        }
-        for (int i = 0; i< headline.length(); i++) {
-            System.out.print(headline5.charAt(i));
-            try {
-                Thread.sleep(delay);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
-            }
-        }
-        for (int i = 0; i< headline.length(); i++) {
-            System.out.print(headline6.charAt(i));
-            try {
-                Thread.sleep(delay);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
-            }
-        }
-
     }
 }
